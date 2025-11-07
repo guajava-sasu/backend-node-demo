@@ -1,0 +1,41 @@
+{
+  "name": "backend-node-demo",
+  "version": "1.0.0",
+  "description": "Démonstration de connexion aux bases de données et de backend node avec typescript",
+  "main": "dist/app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rimraf dist && tsc",
+    "prestart": "npm run build",
+    "start": "node dist/app.js",
+    "predev": "npm run build",
+    "dev": "tsx watch src/app.ts",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.0",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.10",
+    "rimraf": "^6.1.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guajava-sasu/backend-node-demo.git"
+  },
+  "author": "Guajava-SASU",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/guajava-sasu/backend-node-demo/issues"
+  },
+  "homepage": "https://github.com/guajava-sasu/backend-node-demo#readme"
+}
